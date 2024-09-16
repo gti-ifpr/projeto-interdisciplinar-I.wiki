@@ -10,7 +10,7 @@ A concepção dos projetos tem atendido principalmente a demanda de **Sistemas d
 
 Outras demandas da área de gestão da tecnologia da informação, podem ser segurança (redes e informação), otimização de recursos, gestão de serviços de TI, governança de TI, migração para a nuvem, dashboard de BI, automação, IA, monitoramento remoto, planos de recuperação de desastres, soluções de backup e redundância, inovação e de base social. 
 
-[Ementa](https://github.com/gti-ifpr/projeto-interdisciplinar-I/wiki#Ementa)
+Ementa
 
 Um pouco da metodologia
 
