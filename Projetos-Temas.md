@@ -1,12 +1,12 @@
-**2024**
+# **2024**
 
 Algumas propostas de interesse envolvem o uso de conceitos de Data Science. Os temas serão avaliados/apresentados na segunda aula do semestre para aprovação do projeto.
 
 As áreas de interesse são:
 
-Saúde
-Cultura
-Software
+* Saúde
+* Cultura
+* Software
 
 Temas sugeridos (as duplas podem sugerir temas, para serem avaliados):
 
