@@ -1,4 +1,4 @@
-### **## Seja Bem-Vindo!**
+### **Seja Bem-Vindo!**
 
 ________________________________________________________________________________________________
 ## **_“The best way to find out if you can trust somebody is to trust them.” Ernest Hemingway_**
