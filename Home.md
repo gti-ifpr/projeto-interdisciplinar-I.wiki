@@ -1,4 +1,6 @@
-Bem vindos à disciplina de Projeto Interdisciplinar I!
+**## Seja Bem-Vindo!**
+
+## **_“The best way to find out if you can trust somebody is to trust them.” Ernest Hemingway_**
 
 
 Os projetos interdisciplinares tem como objetivo integrar conhecimentos de diferentes áreas da gestão da tecnologia da informação, alinhados aos objetivos da ODS e aplicá-los no desenvolvimento de uma solução para um problema da comunidade local, podendo ter como resultado um sistema, aplicativo, protótipo ou relatório de ensaio, pesquisa ou estudo de caso. 
