@@ -48,3 +48,4 @@ Articulação entre os componentes cursados a fim de favorecer a construção de
 
 Design Thinking e Design Centrado no Usuário
 
+
