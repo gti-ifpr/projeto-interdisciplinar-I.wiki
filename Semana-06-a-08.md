@@ -2,5 +2,3 @@
 
 - Storyboard
 - Prototipação
-
-## **Implementação**
