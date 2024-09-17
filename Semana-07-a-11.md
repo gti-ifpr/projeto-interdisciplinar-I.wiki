@@ -3,4 +3,4 @@
 - Storyboard (contexto de uso)
 - Product Backlog (jira) 
 - Detalhamento do Sprint 1 (jira)
-- Prototipação
+- Prototipação - wireframe (quant-ux)
