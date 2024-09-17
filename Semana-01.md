@@ -1,1 +1,1 @@
-Apresentação da disciplina
+Apresentação da disciplina e propostas de projetos/tema
