@@ -11,13 +11,14 @@ A concepção dos projetos tem atendido principalmente a demanda de **Sistemas d
 Outras demandas da área de gestão da tecnologia da informação, podem ser segurança (redes e informação), otimização de recursos, gestão de serviços de TI, governança de TI, migração para a nuvem, dashboard de BI, automação, IA, monitoramento remoto, planos de recuperação de desastres, soluções de backup e redundância, inovação e de base social.
 
 
-[Exemplos de Projetos](https://github.com/gti-ifpr/projeto-interdisciplinar-I/wiki#Exemplos-de-Projetos)
+Exemplos de Projetos
 
 Ementa
 
 Um pouco da metodologia
 
 Etapas da disciplina
+
 
 
 Exemplos de Projetos 
@@ -43,17 +44,11 @@ Exemplos de Projetos
    - **Interdisciplinaridade**: Envolve TI para sistemas de gestão de big data, engenharia de transportes e políticas urbanas sustentáveis.
    - **Impacto**: Melhora a mobilidade urbana e reduz o impacto ambiental.
 
-### 5. **Smart Grids e Energia Renovável (ODS 7: Energia Limpa e Acessível)**
-   - **Objetivo**: Desenvolver uma rede elétrica inteligente que integre fontes de energia renovável e otimize o uso energético.
-   - **Interdisciplinaridade**: Alia gestão de TI, engenharia elétrica e políticas energéticas.
-   - **Impacto**: Promove o uso eficiente de energias renováveis e a redução da dependência de combustíveis fósseis.
-
-### 6. **Plataforma de Agricultura Inteligente (ODS 2: Fome Zero e Agricultura Sustentável)**
+### 5. **Plataforma de Agricultura Inteligente (ODS 2: Fome Zero e Agricultura Sustentável)**
    - **Objetivo**: Utilizar TI, como inteligência artificial e sensores, para monitorar o solo e otimizar a produção agrícola.
    - **Interdisciplinaridade**: Integra TI, agronomia e políticas de desenvolvimento rural sustentável.
    - **Impacto**: Aumenta a produtividade agrícola enquanto preserva os recursos naturais.
 
-Esses exemplos mostram como a Gestão da TI pode ser aplicada de maneira criativa e sustentável, envolvendo múltiplas disciplinas para enfrentar desafios globais.
 
 Ementa
 
