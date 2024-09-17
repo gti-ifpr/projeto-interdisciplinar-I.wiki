@@ -11,17 +11,7 @@ A concepção dos projetos tem atendido principalmente a demanda de **Sistemas d
 Outras demandas da área de gestão da tecnologia da informação, podem ser segurança (redes e informação), otimização de recursos, gestão de serviços de TI, governança de TI, migração para a nuvem, dashboard de BI, automação, IA, monitoramento remoto, planos de recuperação de desastres, soluções de backup e redundância, inovação e de base social.
 
 
-Exemplos de Projetos
-
-Ementa
-
-Um pouco da metodologia
-
-Etapas da disciplina
-
-
-
-Exemplos de Projetos 
+## Exemplos de Projetos 
 
 
 ### 1. **Gestão de Resíduos Eletrônicos (ODS 12: Consumo e Produção Responsáveis)**
@@ -50,10 +40,11 @@ Exemplos de Projetos
    - **Impacto**: Aumenta a produtividade agrícola enquanto preserva os recursos naturais.
 
 
-Ementa
+## Ementa
 
 Articulação entre os componentes cursados a fim de favorecer a construção de conhecimentos e habilidades necessárias para a prática da Gestão da Tecnologia da Informação. O Projeto interdisciplinar será conduzido de forma integrada por todos os professores das disciplinas envolvidas. Concepção de projetos de Tecnologia da Informação. Compreensão de equipes de Tecnologia da Informação.
 
-Um Pouco da Metodologia
+## Um Pouco da Metodologia
 
-Os estudantes ...
+Design Thinkin e Design Centrado no Usuário
+
