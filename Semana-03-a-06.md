@@ -11,7 +11,7 @@ Ferramentas: https://www.designkit.org/methods.html
 - Pesquisa secundária - trabalhos correlatos
 - Defina seu público - personas
 - Entrevista público alvo - google forms
-- Plano do projeto - cronograma (contexto sequenciador) 
+- Plano do projeto - cronograma (contexto sequenciador de funcionalidades - definição de mvp e incrementos) 
 
 
 
