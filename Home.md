@@ -54,3 +54,6 @@ Ementa
 
 Articulação entre os componentes cursados a fim de favorecer a construção de conhecimentos e habilidades necessárias para a prática da Gestão da Tecnologia da Informação. O Projeto interdisciplinar será conduzido de forma integrada por todos os professores das disciplinas envolvidas. Concepção de projetos de Tecnologia da Informação. Compreensão de equipes de Tecnologia da Informação.
 
+Um Pouco da Metodologia
+
+Os estudantes ...
