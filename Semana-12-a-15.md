@@ -2,5 +2,4 @@
 ## **Implementação**
 
 - Teste de usuário
-- Resumo expandido
-- Relato experiência
+- Oferta extensão
