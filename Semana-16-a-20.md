@@ -1,3 +1,3 @@
-- Pré-banca
+- Pré-banca (qualificação)
 - Resumo expandido
 - Relato de experiência
