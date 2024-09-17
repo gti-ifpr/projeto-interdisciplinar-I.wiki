@@ -46,5 +46,5 @@ Articulação entre os componentes cursados a fim de favorecer a construção de
 
 ## Um Pouco da Metodologia
 
-Design Thinkin e Design Centrado no Usuário
+Design Thinking e Design Centrado no Usuário
 
