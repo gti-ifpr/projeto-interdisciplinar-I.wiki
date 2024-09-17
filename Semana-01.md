@@ -1,1 +1,1 @@
-Apresentação da disciplina e propostas de projetos/tema
+Apresentação da disciplina e propostas de projetos/tema alinhados com os objetivos de desenvolvimento sustentáveis
