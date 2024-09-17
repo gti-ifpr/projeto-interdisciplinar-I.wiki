@@ -1,5 +1,6 @@
 ## **Ideação**
 
 - Storyboard (contexto de uso)
-- Product Backlog (trelo/jira) 
+- Product Backlog (jira) 
+- Detalhamento do Sprint 1 (jira)
 - Prototipação
