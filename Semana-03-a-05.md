@@ -12,11 +12,6 @@ Ferramentas: https://www.designkit.org/methods.html
 - Plano do projeto - cronograma 
 
 
-## **Ideação**
 
-- Storyboard
-- Prototipação
-
-## **Implementação**
 
 
