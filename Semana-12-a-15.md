@@ -3,4 +3,5 @@
 
 - Teste de usabilidade
 - Métricas: taxa de conversão - tempo de utilização
+- Monitoramento do projeto: relatório de desempenho - métricas de fluxo: lead time, cycle time, Throughput e WIP
 - Oferta extensão
