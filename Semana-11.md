@@ -1,4 +1,0 @@
-
-## **Implementação**
-
-- Teste de usuário
