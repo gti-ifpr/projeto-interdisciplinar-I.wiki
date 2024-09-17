@@ -1,11 +1,19 @@
-Design Centrado no Usuário
+# Design Centrado no Usuário
 
 Ferramentas: https://www.designkit.org/methods.html
 
-**Inspiração**
+## **Inspiração**
 
-**Ideação**
+- Alinhe-se com seus objetivos de impacto - planilha
+- Fotojornal - contexto de uso 
+- Pesquisa secundária - trabalhos correlatos
+- Defina seu público - personas
+- Entrevista público alvo - google forms
+- Plano do projeto - cronograma 
 
-**Implementação**
+
+## **Ideação**
+
+## **Implementação**
 
 
