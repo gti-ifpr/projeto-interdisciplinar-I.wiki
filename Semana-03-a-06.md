@@ -11,7 +11,8 @@ Ferramentas: https://www.designkit.org/methods.html
 - Pesquisa secundária - trabalhos correlatos
 - Defina seu público - personas
 - Entrevista público alvo - google forms
-- Plano do projeto - cronograma ou timeline sprints (contexto sequenciador - definição de mvp + incrementos) 
+- Plano do projeto: cronograma ou timeline sprints (contexto sequenciador - definição de mvp + incrementos) - matriz de riscos
+
 
 
 
