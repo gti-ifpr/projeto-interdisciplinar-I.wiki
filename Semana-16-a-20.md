@@ -1,3 +1,4 @@
 - Pré-banca (qualificação)
 - Resumo expandido
 - Relato de experiência
+- Mesa Redonda: ebook 1:1 DE SUCESSO
