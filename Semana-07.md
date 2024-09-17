@@ -1,0 +1,1 @@
+- Mesa Redonda: ebook As 6 competências do Scrum Master de Sucesso
