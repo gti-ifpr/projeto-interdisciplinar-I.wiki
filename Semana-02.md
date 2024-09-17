@@ -1,1 +1,1 @@
-Apresentação/avaliação dos projetos e temas
+Apresentação/avaliação dos projetos
