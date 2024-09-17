@@ -1,5 +1,5 @@
 
 ## **Implementação**
 
-- Teste de usuário
+- Teste de usabilidade
 - Oferta extensão
