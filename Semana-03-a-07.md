@@ -5,7 +5,7 @@ Ferramentas: https://www.designkit.org/methods.html
 ## **Inspiração**
 
 - Alinhe-se com seus objetivos de impacto - planilha
-- Fotojornal - contexto de uso 
+- Fotojornal - entender o contexto de uso 
 - Pesquisa secundária - trabalhos correlatos
 - Defina seu público - personas
 - Entrevista público alvo - google forms
@@ -13,6 +13,9 @@ Ferramentas: https://www.designkit.org/methods.html
 
 
 ## **Ideação**
+
+- Storyboard
+- Prototipação
 
 ## **Implementação**
 
