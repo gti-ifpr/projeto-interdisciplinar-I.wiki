@@ -6,11 +6,12 @@ Ferramentas: https://www.designkit.org/methods.html
 
 ## **Inspiração**
 
-- Alinhe-se com seus objetivos de impacto - planilha
-- Fotojornal - entender o contexto de uso 
-**- Pesquisa secundária - trabalhos correlatos**
+1. Pesquisa secundária - trabalhos correlatos
+2. Entrevista público alvo - google forms
+
 - Defina seu público/personas - https://www.geradordepersonas.com.br
-**- Entrevista público alvo - google forms**
+- Alinhe-se com seus objetivos de impacto - planilha
+- Fotojornal - entender o contexto de uso
 - Plano do projeto: cronograma ou timeline sprints (contexto sequenciador - definição de mvp + incrementos) - matriz de riscos
 
 
