@@ -23,11 +23,11 @@ Sintetize o produto em três objetivos de negócio
 5. Frame Your Design Challenge
 Para auxiliar na visualização das informações coletadas a fim de compreender as necessidades, desafios e problemas, responder as questões predefinidas na ferramenta Design Kit de definição do problema:
 
-1. Qual é o problema que você está tentando resolver?
-2. Faça uma tentativa de enquadrar este desafio como uma questão:
-3. Agora indique o principal resultado que você está tentando alcançar:
-4. Anote aspectos importantes do contexto ou restrições que você precisa considerar:
-5. Quais são algumas das soluções possíveis para sua questão?
+* 1. Qual é o problema que você está tentando resolver?
+* 2. Faça uma tentativa de enquadrar este desafio como uma questão:
+* 3. Agora indique o principal resultado que você está tentando alcançar:
+* 4. Anote aspectos importantes do contexto ou restrições que você precisa considerar:
+* 5. Quais são algumas das soluções possíveis para sua questão?
 
 
 6. Plano do projeto
