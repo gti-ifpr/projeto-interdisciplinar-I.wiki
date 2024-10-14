@@ -17,7 +17,7 @@ Para aprofundar o entendimento das necessidades aplicar um questionário do goog
 
 3. Defina seu público/personas - https://www.geradordepersonas.com.br
 
-4. Alinhe-se com seus objetivos de impacto
+4. Alinhe-se com seus objetivos de impacto.
 Sintetize o produto em três objetivos de negócio
 
 5. Frame Your Design Challenge
