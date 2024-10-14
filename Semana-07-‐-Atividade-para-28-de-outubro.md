@@ -18,11 +18,11 @@ Debate: Métodos de coaching, desafios e como medir o desenvolvimento das equipe
 Pergunta: Como o Scrum Master atua como um agente de mudança dentro da organização e enfrenta resistências à transformação ágil?
 Debate: Estratégias para liderar mudanças organizacionais e adaptar a cultura empresarial ao mindset ágil.
 
-Competência 5: Conhecimento Técnico 
+- Competência 5: Conhecimento Técnico 
 Pergunta: Até que ponto é importante que um Scrum Master tenha conhecimento técnico e como isso contribui para o sucesso da equipe?
 Debate: Diferentes visões sobre a necessidade de conhecimento técnico e como isso facilita a comunicação entre equipes e stakeholders.
 
-Competência 6: Facilitador de Conflitos 
+- Competência 6: Facilitador de Conflitos 
 Pergunta: Quais técnicas podem ser utilizadas para mediar conflitos e manter o ambiente de trabalho colaborativo?
 Debate: Experiências com conflitos em equipes ágeis e como transformá-los em oportunidades de melhoria.
 
