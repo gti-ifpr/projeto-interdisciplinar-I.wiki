@@ -6,20 +6,32 @@ Ferramentas: https://www.designkit.org/methods.html
 
 ## **Inspiração**
 
-1. Pesquisa secundária - trabalhos correlatos
+1. Pesquisa secundária 
+Análise de trabalhos correlatos ou similares para coleta de informações. 
 Consultar:
 - https://sol.sbc.org.br/index.php/indice
 - https://www-periodicos-capes-gov-br.ez109.periodicos.capes.gov.br/index.php
 
-2. Entrevista público alvo - google forms
+2. Entrevista público alvo 
+Para aprofundar o entendimento das necessidades aplicar um questionário do google forms ou entrevista ao público alvo
 
 3. Defina seu público/personas - https://www.geradordepersonas.com.br
 
-4. Alinhe-se com seus objetivos de impacto - planilha
+4. Alinhe-se com seus objetivos de impacto
+Sintetize o produto em três objetivos de negócio
 
-Fotojornal - entender o contexto de uso
+5. Frame Your Design Challenge
+Para auxiliar na visualização das informações coletadas a fim de compreender as necessidades, desafios e problemas, responder as questões predefinidas na ferramenta Design Kit de definição do problema:
 
-Plano do projeto: cronograma ou timeline sprints (contexto sequenciador - definição de mvp + incrementos) - matriz de riscos
+1. Qual é o problema que você está tentando resolver?
+2. Faça uma tentativa de enquadrar este desafio como uma questão:
+3. Agora indique o principal resultado que você está tentando alcançar:
+4. Anote aspectos importantes do contexto ou restrições que você precisa considerar:
+5. Quais são algumas das soluções possíveis para sua questão?
+
+
+6. Plano do projeto
+cronograma ou timeline sprints (contexto sequenciador - definição de mvp + incrementos) - matriz de riscos
 
 
 
