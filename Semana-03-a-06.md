@@ -18,7 +18,7 @@ Para aprofundar o entendimento das necessidades aplicar um questionário do goog
 3. Defina seu público/personas - https://www.geradordepersonas.com.br
 
 4. Alinhe-se com seus objetivos de impacto. (https://www.designkit.org/methods/align-on-your-impact-goals.html)
-Sintetize seu produto em três objetivos de negócio
+Sintetize seu produto em três objetivos de negócio. Exemplo:
 
 ![image](https://github.com/user-attachments/assets/390c3944-cc6c-47eb-8115-0981b84293f5)
 
