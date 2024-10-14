@@ -20,7 +20,7 @@ Para aprofundar o entendimento das necessidades aplicar um questionário do goog
 4. Alinhe-se com seus objetivos de impacto.
 Sintetize o produto em três objetivos de negócio
 
-5. Frame Your Design Challenge
+5. Frame Your Design Challenge.
 Para auxiliar na visualização das informações coletadas a fim de compreender as necessidades, desafios e problemas, responder as questões predefinidas na ferramenta Design Kit de definição do problema:
 
 * 1. Qual é o problema que você está tentando resolver?
