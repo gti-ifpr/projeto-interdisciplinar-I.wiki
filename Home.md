@@ -40,12 +40,7 @@ Outras demandas da área de gestão da tecnologia da informação, podem ser seg
    - **Impacto**: Aumenta a produtividade agrícola enquanto preserva os recursos naturais.
 
 
-## Ementa
 
-Articulação entre os componentes cursados a fim de favorecer a construção de conhecimentos e habilidades necessárias para a prática da Gestão da Tecnologia da Informação. O Projeto interdisciplinar será conduzido de forma integrada por todos os professores das disciplinas envolvidas. Concepção de projetos de Tecnologia da Informação. Compreensão de equipes de Tecnologia da Informação.
 
-## Um Pouco da Metodologia
-
-Design Thinking e Design Centrado no Usuário
 
 
