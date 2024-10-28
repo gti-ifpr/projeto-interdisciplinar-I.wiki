@@ -29,3 +29,16 @@ Debate: Experiências com conflitos em equipes ágeis e como transformá-los em 
 Considerações Finais:
 Individualmente, após as apresentações, fazer uma breve consideração final sobre o tema, com dicas ou reflexões para Scrum Masters em ascensão.
 
+______________
+
+Atividade:
+Analise e discuta as competências do Scrum Master em um contexto real como por exemplo, na implementação do Scrum na Google, Netflix, Spotify ou Amazon.
+
+#### Desempenho nas 6 Competências
+- **Facilitação**: Como o Scrum Master facilitou as reuniões e removeu impedimentos
+- **Serviço ao Time**: Exemplos de como o Scrum Master apoiou a equipe de desenvolvimento
+- **Remoção de Obstáculos**: Descrição dos principais obstáculos e como foram removidos
+- **Promoção do Scrum**: Ações tomadas para promover a cultura Scrum na empresa
+- **Coaching e Mentoria**: Iniciativas de coaching e mentoria para melhorar as habilidades da equipe
+- **Liderança Servidora**: Exemplos de liderança servidora no dia a dia
+
