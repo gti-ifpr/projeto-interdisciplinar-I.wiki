@@ -31,7 +31,7 @@ Individualmente, após as apresentações, fazer uma breve consideração final 
 
 ______________
 
-Atividade:
+Atividade SUAP:
 Analise e discuta as competências do Scrum Master em um contexto real como por exemplo, na implementação do Scrum na Google, Netflix, Spotify ou Amazon.
 
 #### Desempenho nas 6 Competências
