@@ -1,9 +1,9 @@
 ## **Ideação**
 
-- Lean Inception 
-- Storyboard (contexto de uso)
+- Lean Inception  
+- Product Backlog (trello/jira) 
+- Detalhamento do Sprint 1 (trello/jira)
+- Matriz de riscos
 - UI design (guia de estilo)
-- Product Backlog (jira) 
-- Detalhamento do Sprint 1 (jira)
 - Prototipação - wireframe (quant-ux)
 - Planejamento extensão
