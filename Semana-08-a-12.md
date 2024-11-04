@@ -1,5 +1,6 @@
 ## **Ideação**
 
+- Lean Inception 
 - Storyboard (contexto de uso)
 - UI design (guia de estilo)
 - Product Backlog (jira) 
