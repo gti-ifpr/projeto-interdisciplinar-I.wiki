@@ -6,4 +6,4 @@
 - Matriz de riscos (readme)
 - UI design (guia de estilo)
 - Prototipação - wireframe (quant-ux)
-- Planejamento extensão
+
