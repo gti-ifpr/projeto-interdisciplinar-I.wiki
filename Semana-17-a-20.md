@@ -1,4 +1,5 @@
 - Pré-banca (qualificação)
 - Resumo expandido
 - Retrospectiva
+- WIPEX
 - Mesa Redonda: ebook 1:1 DE SUCESSO
